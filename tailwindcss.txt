@@ -1,0 +1,6 @@
+1.postion: 
+->relative
+->absoulte
+->fixed
+->sticky
+2.Display
